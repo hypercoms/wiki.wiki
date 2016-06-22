@@ -1,4 +1,4 @@
-{
-  "user_id" : Number,
-  "timestamp" : Number,
-}
+{    
+  "user_id" : Number,    
+  "timestamp" : Number,  
+}  
